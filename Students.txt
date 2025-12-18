@@ -1,0 +1,4 @@
+Raza Irshad|np03cs4s250030@heraldcollege.edu.np|3D web developer
+Shahid Zigree|sahid@gmail.com|Data Science
+Suraj|Suraj@gmail.com|e-commerce
+Seraj Haidar Rain|np03cs4s250030@heraldcollege.edu.np|HTML,CSS,JS,PHP,MYSQl
